@@ -1,16 +1,18 @@
-## Hi there 👋
+# Денис Галямин
 
-<!--
-**alt-f13/alt-f13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Архитектор облачной инфраструктуры и full-stack разработчик. В ИТ около 20 лет: от эксплуатации и сетей до проектирования облака и разработки сервисов вокруг него.
 
-Here are some ideas to get you started:
+**Инфраструктура.** OpenStack на VMware (VIO, vSphere, vSAN, NSX-T), сеть ЦОД и BGP (собственная AS204576), автоматизация на Ansible от bare metal до готового облака.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Разработка.** TypeScript (NestJS, Next.js), Python, PHP, PostgreSQL / Supabase. Биллинг, платёжные интеграции, B2B-кабинеты, интеграции с LLM.
+
+## Открытый код
+
+- [whmcs-yookassa-recurring](https://github.com/alt-f13/whmcs-yookassa-recurring): платёжный модуль ЮKassa для WHMCS с автоплатежами по сохранённой карте и проверкой вебхуков.
+- [openstack-nginx-proxy](https://github.com/alt-f13/openstack-nginx-proxy): публикация API и консолей приватного OpenStack наружу через nginx в Docker.
+
+Большая часть рабочего кода лежит в приватных репозиториях, покажу на собеседовании.
+
+## Контакты
+
+[LinkedIn](https://www.linkedin.com/in/galyamin) · [Хабр Карьера](https://career.habr.com/srv_root)
