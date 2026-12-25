@@ -1,6 +1,6 @@
 # Денис Галямин
 
-Архитектор облачной инфраструктуры и full-stack разработчик. В ИТ около 20 лет: от эксплуатации и сетей до проектирования облака и разработки сервисов вокруг него.
+Архитектор облачной инфраструктуры и full-stack разработчик. В ИТ больше 20 лет: от эксплуатации и сетей до проектирования облака и разработки сервисов вокруг него.
 
 **Инфраструктура.** OpenStack на VMware (VIO, vSphere, vSAN, NSX-T), сеть ЦОД и BGP (собственная AS204576), автоматизация на Ansible от bare metal до готового облака.
 
@@ -8,6 +8,7 @@
 
 ## Открытый код
 
+- [baremetal-to-cloud-ansible](https://github.com/alt-f13/baremetal-to-cloud-ansible): Ansible-конвейер от железа до облака: iDRAC/Redfish, ESXi, vCenter/vSAN, NSX-T.
 - [whmcs-yookassa-recurring](https://github.com/alt-f13/whmcs-yookassa-recurring): платёжный модуль ЮKassa для WHMCS с автоплатежами по сохранённой карте и проверкой вебхуков.
 - [openstack-nginx-proxy](https://github.com/alt-f13/openstack-nginx-proxy): публикация API и консолей приватного OpenStack наружу через nginx в Docker.
 
